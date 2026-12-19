@@ -17,3 +17,7 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
+
+## Über dieses Projekt
+
+Dieses Projekt entsteht im Rahmen der Lehrveranstaltung Konfigurationsmanagement an der FH Campus02. Ziel ist es, den Umgang mit Git und GitHub praktisch zu üben.
